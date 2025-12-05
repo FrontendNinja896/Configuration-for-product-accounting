@@ -245,6 +245,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<CommonForm>РабочийСтол</CommonForm>
 			<Catalog>Товары</Catalog>
 			<Document>ПоступлениеТоваров</Document>
 			<Document>ПродажаТоваров</Document>
