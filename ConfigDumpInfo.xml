@@ -8,8 +8,8 @@
 		<Metadata name="Catalog.Товары" id="33facf7a-4e14-4999-9723-bf5e839afa35" configVersion="47364a658dc4db428291e13dd200e7b800000000"/>
 		<Metadata name="CommonForm.РабочийСтол" id="5c8c686e-a424-41cd-96d8-c204dfb20938" configVersion="61fb2c5acf86274b806c99c3b4ceeae000000000"/>
 		<Metadata name="CommonForm.РабочийСтол.Form" id="5c8c686e-a424-41cd-96d8-c204dfb20938.0" configVersion="999b7b4fd6778d45abfe6972e67f963f00000000"/>
-		<Metadata name="Configuration.Конфигурация" id="f9972459-9557-4066-8bf3-e44bd8154b0d" configVersion="745cf1326aba3142ba90226b4ef83ea800000000"/>
-		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="66e1c9c5-3a95-477a-b425-8d5542626c01.6" configVersion="d8129a78b1131042bbd79eb213601d4800000000"/>
+		<Metadata name="Configuration.Конфигурация" id="f9972459-9557-4066-8bf3-e44bd8154b0d" configVersion="b23bc49e4181fa46be514a2c28f25fe500000000"/>
+		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="66e1c9c5-3a95-477a-b425-8d5542626c01.6" configVersion="7ba5459dbe41764aa618222b2b05686500000000"/>
 		<Metadata name="Document.ПоступлениеТоваров" id="5db9adda-7e3b-4bd1-89fc-12f8be7797a8" configVersion="31bdc63d9edd6042a36610d33c9acb9500000000">
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.СписокТоваров.Attribute.Товар" id="0da10112-0b40-4fc9-8634-70ecbc1ae1a1"/>
 			<Metadata name="Document.ПоступлениеТоваров.TabularSection.СписокТоваров" id="40f4eb05-fd78-4861-ab45-f0f401c07509"/>
@@ -26,6 +26,12 @@
 		<Metadata name="Report.ОстаткиТоваров" id="e4e2def0-6b54-4390-9f79-b2cb85f8d881" configVersion="26d23692cc260e429996278268cb7be100000000"/>
 		<Metadata name="Report.ОстаткиТоваров.Template.ОсновнаяСхемаКомпоновкиДанных" id="b1cb1ae7-01e4-4b7f-8ce0-52154dbb7f80" configVersion="1ae153e55d8f3c40b8e7f2a01c3d1c3500000000"/>
 		<Metadata name="Report.ОстаткиТоваров.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="b1cb1ae7-01e4-4b7f-8ce0-52154dbb7f80.0" configVersion="32f8989de5330644bea8f0f960ce020a00000000"/>
+		<Metadata name="Role.Администратор" id="f79859e2-dab7-42f5-8864-6ffe71ac738e" configVersion="6546b248524dad46b8a98dac980be1dd00000000"/>
+		<Metadata name="Role.Администратор.Rights" id="f79859e2-dab7-42f5-8864-6ffe71ac738e.0" configVersion="83b9a9b75054954c9db1aa1470c3bce700000000"/>
+		<Metadata name="Role.Менеджер" id="eef1e07e-26a8-49d7-8eb7-ad9535220529" configVersion="c1d161c3b5805c45a58c6aea6f6d906300000000"/>
+		<Metadata name="Role.Менеджер.Rights" id="eef1e07e-26a8-49d7-8eb7-ad9535220529.0" configVersion="a0e0e045bbcc8741af8454733318118100000000"/>
+		<Metadata name="Role.Руководитель" id="20fed473-8be1-4195-89e4-2bd992e33309" configVersion="6aabc9b114388549a27d35fb751ec9bc00000000"/>
+		<Metadata name="Role.Руководитель.Rights" id="20fed473-8be1-4195-89e4-2bd992e33309.0" configVersion="a6e20b2beb1c154ca11301a5fc9121cf00000000"/>
 		<Metadata name="Sequence.КонтрольОстатков" id="99aa217f-40d1-4e2c-842d-c3767a24035f" configVersion="a786026e3c6eec43ba0d06d8eadda7e100000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
